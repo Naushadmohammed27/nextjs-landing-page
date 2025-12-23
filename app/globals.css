@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #111;
+  color: #fff;
+}
+
+.hero {
+  padding: 80px;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.hero button {
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: white;
+}
